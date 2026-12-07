@@ -1,0 +1,10 @@
+*.jsonl
+*.csv
+*.log
+*.txt
+base_test/
+sft_test/
+sft_out/
+tmp/
+__pycache__/
+.terraform/
