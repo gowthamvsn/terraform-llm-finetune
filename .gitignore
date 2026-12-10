@@ -8,3 +8,8 @@ sft_out/
 tmp/
 __pycache__/
 .terraform/
+nomod_test/
+dpo_test/
+dpoeval_test/
+sft_nomod_out/
+dpo_out/
